@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<!--проект планет, при наведении на одну планету она выбвигается и появляется каккая-то
+информация, а все остальные планеты чуть чуть уходят на задний фон, а солнце пусть немного пульсирует-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+
+</head>
+
+<body>
+
+    <main>
+        <section class="obsh">
+            <div class="planet-sun">
+                <div class="planet-inf-left">
+                    <h1>Солнце</h1>
+                    <p> Единственная звезда Солнечной системы и одна из звёзд Галактики (Млечный Путь).
+                        Вокруг Солнца обращаются другие объекты этой системы: планеты и их спутники, карликовые планеты
+                        и их спутники, астероиды, метеороиды, кометы и космическая пыль.
+                        Средняя плотность Солнца составляет 1,4 г/см³ (в 1,4 раза больше, чем у воды).
+                        Эффективная температура поверхности Солнца — 5780 кельвинов (5506 °С).
+                    </p>
+                    <button onclick="document.getElementById('1demoDialog').showModal()"
+                        class="button_video">Купить</button>
+                </div>
+                <img class="sun" src="sun2.png" alt="">
+                <dialog id="1demoDialog">
+                    <article class="prodav">
+                        <div class="card">
+                            <h1>Солнце</h1>
+                            <div><img class="sun" src="sun2.png" alt=""></div>
+                        </div>
+                        <div class="card">
+                            <div class="checkbox-group">
+                                <label for="">
+                                    <input class="chek-dost" type="checkbox" name=" interests" value="web">Доставка
+                                </label>
+                                <details>
+                                    <summary>Сообщение для доставки</summary>
+                                    <textarea id="message" rows="4" placeholder="Введите ваше сообщение"></textarea>
+                                </details>
+                                <div>
+                                    <div class="form-group">
+                                        <button type="submit" class="btn btn-primary">Оплатить</button>
+                                        <button type="reset" class="btn btn-secondary">Сбросить</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                            class="fa-solid fa-x"></i></button>
+                </dialog>
+            </div>
+
+            <section class="planet-group">
+                <div class="planet">
+                    <div class="planet-inf">
+                        <h1>Меркурий</h1>
+                        <p>Наименьшая планета Солнечной системы и самая близкая к Солнцу. Названа в честь древнеримского
+                            бога торговли — быстрого Меркурия, поскольку она движется по небу быстрее других планет.
+                            Период обращения вокруг Солнца составляет всего 87,97 земных суток (3 земных месяца) — самый
+                            быстрый облёт Солнца среди всех планет Солнечной системы.</p>
+                        <button>Купить</button>
+                    </div>
+                    <img src="https://static.vecteezy.com/system/resources/previews/048/412/690/large_2x/mercury-planet-on-transparent-backdrop-free-png.png"
+                        alt="Mercury">
+                </div>
+                <div class="planet">
+                    <div class="planet-inf">
+                        <h1>Венера</h1>
+                        <p>Вторая по удалённости от Солнца и шестая по размеру планета Солнечной системы, наряду с
+                            Меркурием, Землёй и Марсом принадлежащая к семейству планет земной группы.
+                            Венерианский год составляет 224,7 земных суток.
+                            Она имеет самый длинный период вращения вокруг своей оси среди всех планет Солнечной системы
+                            и вращается
+                            противоположном направлении.</p>
+                        <button>Купить</button>
+                    </div>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Full_Venus.png" alt="">
+                </div>
+                <div class="planet">
+                    <div class="planet-inf-alter">
+                        <h1>Земля</h1>
+                        <p>Третья по удалённости от Солнца планета Солнечной системы.
+                            Самая плотная, пятая по диаметру и массе среди всех планет Солнечной системы и крупнейшая
+                            среди планет земной группы, в которую входят также Меркурий, Венера и Марс.
+                            Единственное известное человеку в настоящее время тело во Вселенной, населённое живыми
+                            организмами.</p>
+                        <button>Купить</button>
+                    </div>
+                    <img class="earth" src="earth.png" alt="">
+                </div>
+                <div class="planet">
+                    <div class="planet-inf-alter">
+                        <h1>Марс</h1>
+                        <p>Четвёртая по удалённости от Солнца и седьмая по размеру планета Солнечной системы.
+                            Названа в честь Марса — древнеримского бога войны, соответствующего древнегреческому Аресу.
+                            Из-за красноватого оттенка поверхности, придаваемого ей минералом маггемитом Марс называют
+                            Красной планетой.</p>
+                        <button>Купить</button>
+                    </div>
+                    <img class="earth"
+                        src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVwyF9xE9COWb6CVIjit7c2A2h5F8NN-ZPsnrd-UhijRSZFmHN94Puo1GDelSMl5NQJ8WEwrPmIWSPq-LVflcPSffmTponUNIswaxHw929Phexnsihyou87HRO2urAnPwcjYUxJDs4fPzw/s640/mars_planet_PNG26.png"
+                        alt="">
+                </div>
+                <div class="planet">
+                    <div class="planet-inf-alter">
+                        <h1>Юпитер</h1>
+                        <p>Самая большая планета в Солнечной системе, пятая по удалённости от Солнца.
+                            Наряду с Сатурном Юпитер классифицируется как газовый гигант.
+                            Ряд атмосферных явлений на Юпитере — штормы, молнии, полярные сияния, — имеют масштабы, на
+                            порядки превосходящие земные.
+                        </p>
+                        <button>Купить</button>
+                    </div>
+                    <img class="earth" src="upiter2.png" alt="">
+                </div>
+                <div class="planet">
+                    <div class="planet-inf-alter">
+                        <h1>Сатурн</h1>
+                        <p>Шестая планета по удалённости от Солнца и вторая по размерам планета в Солнечной системе.
+                            Сатурн классифицируется как газовый гигант. Планета названа в честь римского бога
+                            земледелия.
+                            В основном Сатурн состоит из водорода, с примесями гелия и следами воды, метана, аммиака и
+                            тяжёлых элементов.</p>
+                        <button>Купить</button>
+                    </div>
+                    <img class="saturn" src="saturn.png" alt="">
+                </div>
+                <div class="planet">
+                    <div class="planet-inf-alter">
+                        <h1>Уран</h1>
+                        <p>Седьмая по удалённости от Солнца, третья по диаметру и четвёртая по массе.
+                            В отличие от газовых гигантов — Сатурна и Юпитера, в недрах Урана и схожего с ним Нептуна
+                            отсутствует металлический водород, но зато много льда в его высокотемпературных
+                            модификациях.
+                        </p>
+                        <button>Купить</button>
+                    </div>
+                    <img class="saturn" src="https://upload.wikimedia.org/wikipedia/commons/3/34/Transparent_Uranus.png"
+                        alt="">
+
+                </div>
+                <div class="planet">
+                    <div class="planet-inf-alter">
+                        <h1>Нептун</h1>
+                        <p>Восьмая и самая дальняя от Солнца планета Солнечной системы.
+                            Его масса превышает массу Земли в 17,2 раза и является третьей среди планет Солнечной
+                            системы, а по экваториальному диаметру Нептун занимает четвёртое место, превосходя Землю в
+                            3,9 раза.
+                            Планета названа в честь Нептуна — римского бога морей.</p>
+                        <button>Купить</button>
+                    </div>
+                    <img class="saturn"
+                        src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Transparent_Neptune.png" alt="">
+                </div>
+                <div class="planet">
+                    <div class="planet-inf-alter">
+                        <h1>Плутон</h1>
+                        <p>Крупнейшая известная карликовая планета Солнечной системы, транснептуновый объект и десятое
+                            по массе небесное тело, обращающееся вокруг Солнца — после восьми планет и Эриды.
+                            Первоначально Плутон считали девятой классической планетой, но с 2006 года он считается
+                            карликовой планетой и крупнейшим объектом пояса Койпера.</p>
+                        <button>Купить</button>
+                    </div>
+                    <img class="saturn"
+                        src="https://static.vecteezy.com/system/resources/previews/045/979/649/non_2x/transparent-pluto-globe-on-white-background-free-png.png"
+                        alt="">
+                </div>
+            </section>
+        </section>
+    </main>
+
+</body>
+<script>
+    // Обработчик события загрузки DOM
+    document.addEventListener('DOMContentLoaded', function () {
+
+        // Интерактивность для карточек
+        const cards = document.querySelectorAll('.card');
+        cards.forEach(card => {
+            card.addEventListener('mouseenter', function () {
+                // Эффект при наведении
+                this.style.transform = 'translateY(-5px)';
+            });
+            card.addEventListener('mouseleave', function () {
+                // Возврат в исходное состояние
+                this.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Обработка отправки формы
+        const form = document.querySelector('.form-example');
+        if (form) {
+            form.addEventListener('submit', function (e) {
+                e.preventDefault(); // Отмена стандартной отправки
+                alert('Форма отправлена! (Это демонстрация)');
+            });
+        }
+    });
+</script>
+
+</html>

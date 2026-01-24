@@ -1,0 +1,559 @@
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serifs;
+    line-height: 2rem;
+    color: #e2e2e2;
+    background-color: #242424;
+    background-image: radial-gradient(circle at 25% top,
+            rgba(54, 21, 107, 0.37),
+            rgba(50, 3, 59, 0.589)), url(i.jpg);
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+.planet-group {
+    position: absolute;
+    margin-top: 2.5rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    top: 45%;
+    right: 25%;
+    text-align: center;
+    border-radius: 70%;
+    max-width: 50%;
+    max-height: 50%;
+}
+
+.planet {
+    padding: 1rem;
+    flex: 1 1 auto;
+    text-align: center;
+    min-width: 60px;
+    z-index: 20;
+}
+
+img {
+
+    max-width: 160%;
+    max-height: 160%;
+    transition: transform 0.3s;
+}
+
+img:hover {
+    transform: scale(1.5);
+}
+
+.planet-group:hover .planet {
+    transform: scale(0.7);
+    transition: transform 0.3s;
+    position: relative;
+    z-index: 20;
+}
+
+.planet-group:hover .planet:hover .planet-group:hover .planet:hover .earth .planet-group:hover .planet:hover .saturn {
+    transform: scale(1.5);
+    transition: transform 0.3s;
+    z-index: 1000;
+}
+
+.planet-group:hover .planet:hover img {
+    z-index: 1000;
+    position: relative;
+}
+
+.planet:hover {
+    animation: pulse 4s infinite;
+}
+
+.planet:hover body main {
+    filter: brightness(0.1);
+}
+
+main {
+    height: 100%;
+    width: 100%;
+}
+
+.earth {
+    max-width: 200%;
+    max-height: 200%;
+}
+
+.saturn {
+    max-width: 180%;
+    max-height: 180%;
+}
+
+.sun {
+    max-width: 50%;
+    max-height: 50%;
+    animation: pulse 4s infinite;
+    transition: none;
+    margin: 0 auto;
+    display: block;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.planet-inf {
+    position: absolute;
+    transform: scale(0.9);
+    left: 25%;
+    bottom: -150%;
+    width: 200%;
+    max-height: 250px;
+    background: #242424;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgb(0, 0, 0);
+    opacity: 0;
+    visibility: hidden;
+    z-index: 10000;
+    border: 1px solid rgba(126, 46, 255, 0.507);
+    transition: left .2s linear;
+    animation: ani 3s forwards;
+}
+
+.planet-inf h1,
+.planet-inf-alter h1 {
+    margin: 0 0;
+    line-height: 100%;
+    color: #963bff;
+    font-size: 12px;
+    text-align: center;
+    text-shadow: 0 0 10px rgba(47, 28, 136, 0.507);
+}
+
+.planet-inf p {
+    margin: 0 0 15px 0;
+    color: #bc81ff;
+    line-height: 170%;
+    font-size: 10px;
+    text-align: center;
+}
+
+.planet:hover .planet-inf {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-34%) scale(1);
+    transition: bottom .2s linear;
+    bottom: -160%;
+}
+
+.planet-inf-alter {
+    position: absolute;
+    transform: scale(0.9);
+    left: 40%;
+    bottom: -150%;
+    width: 200%;
+    max-height: 250px;
+    background: #242424;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgb(0, 0, 0);
+    opacity: 0;
+    visibility: hidden;
+    z-index: 10000;
+    border: 1px solid rgba(126, 46, 255, 0.507);
+    transition: left .2s linear;
+    animation: ani 3s forwards;
+}
+
+
+.planet-inf-alter p {
+    margin: 0 0 15px 0;
+    color: #bc81ff;
+    line-height: 170%;
+    font-size: 10px;
+    text-align: center;
+}
+
+.planet:hover .planet-inf-alter {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-34%) scale(1);
+    transition: bottom .2s linear;
+    bottom: -130%;
+}
+
+.planet-sun {
+    position: relative;
+    display: block;
+    margin: 3rem auto;
+    width: fit-content;
+    text-align: center;
+    width: 60%;
+    height: 60%;
+}
+
+button {
+    background: #af24ff;
+    /* Придадим яркости! */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+button:hover {
+    background: #360752;
+}
+
+.button-modal {
+    position: absolute;
+    padding: 0.5rem;
+    top: 10px;
+    right: 10px;
+    border-radius: 50%;
+    background: none;
+    color: #ffffff;
+}
+
+.button-modal:hover {
+    background: #bd53e7;
+}
+
+.card {
+    color: #c99aff;
+    flex: 1;
+    gap: 2rem;
+}
+
+.prodav {
+    display: flex;
+    flex: 1;
+    gap: 2rem;
+}
+
+.checkbox-group {
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.form-group{
+    margin-bottom: 1.5rem;
+}
+.form-group label{
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea{
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus{
+outline: none;
+border-color: #bd53e7;
+box-shadow: 0 0 0 0.2rem rgba(74,144,226,0.25);
+}
+.btn-primary{
+background-color: #8926b1;
+color: white;
+margin-top: 5rem;
+}
+.btn-primary:hover{
+    background-color: #de8efd;
+    transform: translateY(-2px);
+}
+.btn-secondary {
+    background-color: #652380;
+    color: white;
+    margin-left: 0.5rem;
+}
+.btn-secondary:hover{
+    background-color:#bd53e7;
+    transform: translateY(-2px);
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin-right: 0.5rem;
+}
+
+dialog {
+    border: none;
+    background: rgb(31, 1, 51);
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.2);
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.chek-dost {
+    cursor: pointer;
+    appearance: none;
+    text-align: center;
+    align-items: center;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: #330063;
+    border: 1px solid #562386;
+    border-radius: 3px;
+    cursor: pointer;
+    position: relative;
+    margin: 10px;
+}
+
+
+input[type="checkbox"]:checked {
+    background-color: #ab50ff;
+    border: 1px solid #6219a5;
+
+}
+
+input[type="checkbox"]:checked::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 1px;
+    width: 6px;
+    height: 12px;
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+    border-color: white;
+    border-style: solid;
+}
+
+details{
+    background-color: #8119bd;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid #af48d8;
+    opacity: 0;
+}
+summary{
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+textarea{
+    width: 80%;
+    padding: 0.75rem;
+    border: 1px solid #c267ff;
+    background: #8119bd;
+    color: white;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+::placeholder{
+    color: white;
+}
+textarea:focus{
+outline: none;
+border-color: #8119bd;
+box-shadow: 0 0 0 0.2rem rgba(74,144,226,0.25);
+}
+.planet-sun .planet-inf-left {
+    position: absolute;
+    transform: scale(0.9);
+    left: 60%;
+    bottom: -50%;
+    max-width: 250px;
+    max-height: 250px;
+    background: #242424;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgb(0, 0, 0);
+    opacity: 0;
+    visibility: hidden;
+    z-index: 10000;
+    border: 1px solid rgba(126, 46, 255, 0.507);
+    transition: left .2s linear;
+    opacity: 0;
+    animation: ani 3s forwards;
+}
+
+@keyframes ani {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.planet-inf-left h1 {
+    margin: 0 0;
+    line-height: 100%;
+    color: #963bff;
+    font-size: 12px;
+    text-align: center;
+    text-shadow: 0 0 10px rgba(47, 28, 136, 0.507);
+}
+
+.obsh {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.planet-inf-left p {
+    margin: 0 0 15px 0;
+    color: #bc81ff;
+    line-height: 170%;
+    font-size: 10px;
+    text-align: center;
+}
+
+.planet-sun:hover .planet-inf-left {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-0%) scale(1);
+    transition: bottom .2s linear;
+    left: -10%;
+    bottom: -0%;
+}
+
+@media (max-width: 768px) {
+    .obsh {
+        margin-bottom: 12rem;
+        display: block;
+    }
+
+    .planet-group {
+        display: none;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0.5rem;
+        min-height: 100vh;
+    }
+
+    .planet-sun {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        margin: 1rem auto 2rem auto;
+        order: 0;
+    }
+
+    .sun {
+        max-width: 70%;
+        max-height: 70%;
+    }
+
+    .planet-group {
+        position: static;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.2rem;
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .planet-group .planet img {
+        max-width: 70px;
+        max-height: 70px;
+        margin-bottom: 3rem;
+    }
+
+    .planet-group .earth,
+    .planet-group .saturn {
+        max-width: 90px;
+        max-height: 90px;
+    }
+
+    .planet-sun .planet-inf-left {
+        position: absolute;
+        left: 50%;
+        top: 100%;
+        transform: translateX(-50%) translateY(15px) scale(0.95);
+        width: 90%;
+        height: 90%;
+        max-width: 280px;
+        margin: 0 auto;
+        opacity: 0;
+        visibility: hidden;
+        max-height: 250px;
+        padding: 15px;
+        transition: all 0.3s ease;
+    }
+
+    .planet-inf,
+    .planet-inf-alter {
+        position: absolute;
+        left: -200px;
+        top: 50%;
+        transform: translateY(-50%) scale(0.95);
+        width: 180px;
+    }
+
+    .planet-inf h1,
+    .planet-inf-alter h1,
+    .planet-sun .planet-inf-left h1 {
+        font-size: 16px;
+    }
+
+    .planet-inf p,
+    .planet-inf-alter p,
+    .planet-sun .planet-inf-left p {
+        font-size: 12px;
+    }
+
+    .planet:hover .planet-inf,
+    .planet:hover .planet-inf-alter {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(-50%) scale(1);
+        left: 50%;
+    }
+
+    .planet-sun:hover .planet-inf-left {
+        opacity: 1;
+        visibility: visible;
+        transform: translateX(-50%) translateY(10px) scale(1);
+        left: 50%;
+
+    }
+}
