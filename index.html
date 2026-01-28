@@ -35,22 +35,38 @@
                         <div class="card">
                             <h1>Солнце</h1>
                             <div><img class="sun" src="sun2.png" alt=""></div>
+                            <div class="glowing-text">2025</div>
                         </div>
                         <div class="card">
                             <div class="checkbox-group">
-                                <label for="">
-                                    <input class="chek-dost" type="checkbox" name=" interests" value="web">Доставка
-                                </label>
-                                <details>
-                                    <summary>Сообщение для доставки</summary>
-                                    <textarea id="message" rows="4" placeholder="Введите ваше сообщение"></textarea>
-                                </details>
-                                <div>
+
+                                <form class="form-example">
                                     <div class="form-group">
-                                        <button type="submit" class="btn btn-primary">Оплатить</button>
-                                        <button type="reset" class="btn btn-secondary">Сбросить</button>
+                                        <label for="name">Имя:
+                                        </label>
+                                        <input type="text" id="name" placeholder="Введите ваше имя">
                                     </div>
-                                </div>
+                                    <div class="form-group">
+                                        <label for="email">Email:
+                                        </label>
+                                        <input type="email" id="email" placeholder="Введите ваш email">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="email">Адрес:
+                                        </label>
+                                        <input type="text" id="adres" placeholder="Введите ваш email">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="message">Сообщение для доставки:
+                                        </label>
+                                        <textarea id="message" rows="4" placeholder="Введите ваше сообщение"></textarea>
+                                    </div>
+
+                                    <div>
+                                        <div class="form-group">
+                                            <button type="submit" class="btn btn-primary">Оплатить</button>
+                                        </div>
+                                    </div>
                             </div>
                         </div>
                     </article>
@@ -71,6 +87,50 @@
                     </div>
                     <img src="https://static.vecteezy.com/system/resources/previews/048/412/690/large_2x/mercury-planet-on-transparent-backdrop-free-png.png"
                         alt="Mercury">
+                    <dialog id="1demoDialog">
+                        <article class="prodav">
+                            <div class="card">
+                                <h1>Солнце</h1>
+                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <div class="glowing-text">2025</div>
+                            </div>
+                            <div class="card">
+                                <div class="checkbox-group">
+
+                                    <form class="form-example">
+                                        <div class="form-group">
+                                            <label for="name">Имя:
+                                            </label>
+                                            <input type="text" id="name" placeholder="Введите ваше имя">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Email:
+                                            </label>
+                                            <input type="email" id="email" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Адрес:
+                                            </label>
+                                            <input type="text" id="adres" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="message">Сообщение для доставки:
+                                            </label>
+                                            <textarea id="message" rows="4"
+                                                placeholder="Введите ваше сообщение"></textarea>
+                                        </div>
+
+                                        <div>
+                                            <div class="form-group">
+                                                <button type="submit" class="btn btn-primary">Оплатить</button>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+                        </article>
+                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                                class="fa-solid fa-x"></i></button>
+                    </dialog>
                 </div>
                 <div class="planet">
                     <div class="planet-inf">
@@ -84,6 +144,50 @@
                         <button>Купить</button>
                     </div>
                     <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Full_Venus.png" alt="">
+                    <dialog id="1demoDialog">
+                        <article class="prodav">
+                            <div class="card">
+                                <h1>Солнце</h1>
+                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <div class="glowing-text">2025</div>
+                            </div>
+                            <div class="card">
+                                <div class="checkbox-group">
+
+                                    <form class="form-example">
+                                        <div class="form-group">
+                                            <label for="name">Имя:
+                                            </label>
+                                            <input type="text" id="name" placeholder="Введите ваше имя">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Email:
+                                            </label>
+                                            <input type="email" id="email" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Адрес:
+                                            </label>
+                                            <input type="text" id="adres" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="message">Сообщение для доставки:
+                                            </label>
+                                            <textarea id="message" rows="4"
+                                                placeholder="Введите ваше сообщение"></textarea>
+                                        </div>
+
+                                        <div>
+                                            <div class="form-group">
+                                                <button type="submit" class="btn btn-primary">Оплатить</button>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+                        </article>
+                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                                class="fa-solid fa-x"></i></button>
+                    </dialog>
                 </div>
                 <div class="planet">
                     <div class="planet-inf-alter">
@@ -96,6 +200,50 @@
                         <button>Купить</button>
                     </div>
                     <img class="earth" src="earth.png" alt="">
+                    <dialog id="1demoDialog">
+                        <article class="prodav">
+                            <div class="card">
+                                <h1>Солнце</h1>
+                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <div class="glowing-text">2025</div>
+                            </div>
+                            <div class="card">
+                                <div class="checkbox-group">
+
+                                    <form class="form-example">
+                                        <div class="form-group">
+                                            <label for="name">Имя:
+                                            </label>
+                                            <input type="text" id="name" placeholder="Введите ваше имя">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Email:
+                                            </label>
+                                            <input type="email" id="email" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Адрес:
+                                            </label>
+                                            <input type="text" id="adres" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="message">Сообщение для доставки:
+                                            </label>
+                                            <textarea id="message" rows="4"
+                                                placeholder="Введите ваше сообщение"></textarea>
+                                        </div>
+
+                                        <div>
+                                            <div class="form-group">
+                                                <button type="submit" class="btn btn-primary">Оплатить</button>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+                        </article>
+                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                                class="fa-solid fa-x"></i></button>
+                    </dialog>
                 </div>
                 <div class="planet">
                     <div class="planet-inf-alter">
@@ -109,6 +257,50 @@
                     <img class="earth"
                         src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVwyF9xE9COWb6CVIjit7c2A2h5F8NN-ZPsnrd-UhijRSZFmHN94Puo1GDelSMl5NQJ8WEwrPmIWSPq-LVflcPSffmTponUNIswaxHw929Phexnsihyou87HRO2urAnPwcjYUxJDs4fPzw/s640/mars_planet_PNG26.png"
                         alt="">
+                    <dialog id="1demoDialog">
+                        <article class="prodav">
+                            <div class="card">
+                                <h1>Солнце</h1>
+                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <div class="glowing-text">2025</div>
+                            </div>
+                            <div class="card">
+                                <div class="checkbox-group">
+
+                                    <form class="form-example">
+                                        <div class="form-group">
+                                            <label for="name">Имя:
+                                            </label>
+                                            <input type="text" id="name" placeholder="Введите ваше имя">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Email:
+                                            </label>
+                                            <input type="email" id="email" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Адрес:
+                                            </label>
+                                            <input type="text" id="adres" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="message">Сообщение для доставки:
+                                            </label>
+                                            <textarea id="message" rows="4"
+                                                placeholder="Введите ваше сообщение"></textarea>
+                                        </div>
+
+                                        <div>
+                                            <div class="form-group">
+                                                <button type="submit" class="btn btn-primary">Оплатить</button>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+                        </article>
+                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                                class="fa-solid fa-x"></i></button>
+                    </dialog>
                 </div>
                 <div class="planet">
                     <div class="planet-inf-alter">
@@ -121,6 +313,50 @@
                         <button>Купить</button>
                     </div>
                     <img class="earth" src="upiter2.png" alt="">
+                    <dialog id="1demoDialog">
+                        <article class="prodav">
+                            <div class="card">
+                                <h1>Солнце</h1>
+                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <div class="glowing-text">2025</div>
+                            </div>
+                            <div class="card">
+                                <div class="checkbox-group">
+
+                                    <form class="form-example">
+                                        <div class="form-group">
+                                            <label for="name">Имя:
+                                            </label>
+                                            <input type="text" id="name" placeholder="Введите ваше имя">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Email:
+                                            </label>
+                                            <input type="email" id="email" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Адрес:
+                                            </label>
+                                            <input type="text" id="adres" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="message">Сообщение для доставки:
+                                            </label>
+                                            <textarea id="message" rows="4"
+                                                placeholder="Введите ваше сообщение"></textarea>
+                                        </div>
+
+                                        <div>
+                                            <div class="form-group">
+                                                <button type="submit" class="btn btn-primary">Оплатить</button>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+                        </article>
+                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                                class="fa-solid fa-x"></i></button>
+                    </dialog>
                 </div>
                 <div class="planet">
                     <div class="planet-inf-alter">
@@ -146,7 +382,50 @@
                     </div>
                     <img class="saturn" src="https://upload.wikimedia.org/wikipedia/commons/3/34/Transparent_Uranus.png"
                         alt="">
+                    <dialog id="1demoDialog">
+                        <article class="prodav">
+                            <div class="card">
+                                <h1>Солнце</h1>
+                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <div class="glowing-text">2025</div>
+                            </div>
+                            <div class="card">
+                                <div class="checkbox-group">
 
+                                    <form class="form-example">
+                                        <div class="form-group">
+                                            <label for="name">Имя:
+                                            </label>
+                                            <input type="text" id="name" placeholder="Введите ваше имя">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Email:
+                                            </label>
+                                            <input type="email" id="email" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Адрес:
+                                            </label>
+                                            <input type="text" id="adres" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="message">Сообщение для доставки:
+                                            </label>
+                                            <textarea id="message" rows="4"
+                                                placeholder="Введите ваше сообщение"></textarea>
+                                        </div>
+
+                                        <div>
+                                            <div class="form-group">
+                                                <button type="submit" class="btn btn-primary">Оплатить</button>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+                        </article>
+                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                                class="fa-solid fa-x"></i></button>
+                    </dialog>
                 </div>
                 <div class="planet">
                     <div class="planet-inf-alter">
@@ -160,6 +439,50 @@
                     </div>
                     <img class="saturn"
                         src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Transparent_Neptune.png" alt="">
+                    <dialog id="1demoDialog">
+                        <article class="prodav">
+                            <div class="card">
+                                <h1>Солнце</h1>
+                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <div class="glowing-text">2025</div>
+                            </div>
+                            <div class="card">
+                                <div class="checkbox-group">
+
+                                    <form class="form-example">
+                                        <div class="form-group">
+                                            <label for="name">Имя:
+                                            </label>
+                                            <input type="text" id="name" placeholder="Введите ваше имя">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Email:
+                                            </label>
+                                            <input type="email" id="email" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Адрес:
+                                            </label>
+                                            <input type="text" id="adres" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="message">Сообщение для доставки:
+                                            </label>
+                                            <textarea id="message" rows="4"
+                                                placeholder="Введите ваше сообщение"></textarea>
+                                        </div>
+
+                                        <div>
+                                            <div class="form-group">
+                                                <button type="submit" class="btn btn-primary">Оплатить</button>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+                        </article>
+                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                                class="fa-solid fa-x"></i></button>
+                    </dialog>
                 </div>
                 <div class="planet">
                     <div class="planet-inf-alter">
@@ -173,6 +496,50 @@
                     <img class="saturn"
                         src="https://static.vecteezy.com/system/resources/previews/045/979/649/non_2x/transparent-pluto-globe-on-white-background-free-png.png"
                         alt="">
+                    <dialog id="1demoDialog">
+                        <article class="prodav">
+                            <div class="card">
+                                <h1>Солнце</h1>
+                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <div class="glowing-text">2025</div>
+                            </div>
+                            <div class="card">
+                                <div class="checkbox-group">
+
+                                    <form class="form-example">
+                                        <div class="form-group">
+                                            <label for="name">Имя:
+                                            </label>
+                                            <input type="text" id="name" placeholder="Введите ваше имя">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Email:
+                                            </label>
+                                            <input type="email" id="email" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Адрес:
+                                            </label>
+                                            <input type="text" id="adres" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="message">Сообщение для доставки:
+                                            </label>
+                                            <textarea id="message" rows="4"
+                                                placeholder="Введите ваше сообщение"></textarea>
+                                        </div>
+
+                                        <div>
+                                            <div class="form-group">
+                                                <button type="submit" class="btn btn-primary">Оплатить</button>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+                        </article>
+                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                                class="fa-solid fa-x"></i></button>
+                    </dialog>
                 </div>
             </section>
         </section>
