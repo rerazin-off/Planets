@@ -14,6 +14,9 @@
 </head>
 
 <body>
+    <div id='stars'></div>
+    <div id='stars2'></div>
+    <div id='stars3'></div>
 
     <main>
         <section class="obsh">
@@ -26,8 +29,8 @@
                         Средняя плотность Солнца составляет 1,4 г/см³ (в 1,4 раза больше, чем у воды).
                         Эффективная температура поверхности Солнца — 5780 кельвинов (5506 °С).
                     </p>
-                    <button onclick="document.getElementById('1demoDialog').showModal()"
-                        class="button_video">Купить</button>
+                    <button onclick="document.getElementById('1demoDialog').showModal()" class="button_video"
+                        type=none>Купить</button>
                 </div>
                 <img class="sun" src="sun2.png" alt="">
                 <dialog id="1demoDialog">
@@ -70,7 +73,7 @@
                             </div>
                         </div>
                     </article>
-                    <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                    <button class="button-modal" onclick="document.getElementById('1demoDialog').close()" type="reset"> <i
                             class="fa-solid fa-x"></i></button>
                 </dialog>
             </div>
@@ -83,15 +86,17 @@
                             бога торговли — быстрого Меркурия, поскольку она движется по небу быстрее других планет.
                             Период обращения вокруг Солнца составляет всего 87,97 земных суток (3 земных месяца) — самый
                             быстрый облёт Солнца среди всех планет Солнечной системы.</p>
-                        <button>Купить</button>
+                        <button onclick="document.getElementById('2demoDialog').showModal()" class="button_video"
+                            type="reset">Купить</button>
                     </div>
                     <img src="https://static.vecteezy.com/system/resources/previews/048/412/690/large_2x/mercury-planet-on-transparent-backdrop-free-png.png"
                         alt="Mercury">
-                    <dialog id="1demoDialog">
+                    <dialog id="2demoDialog">
                         <article class="prodav">
                             <div class="card">
-                                <h1>Солнце</h1>
-                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <h1>Меркурий</h1>
+                                <div><img src="https://static.vecteezy.com/system/resources/previews/048/412/690/large_2x/mercury-planet-on-transparent-backdrop-free-png.png"
+                        alt="Mercury"></div>
                                 <div class="glowing-text">2025</div>
                             </div>
                             <div class="card">
@@ -128,8 +133,8 @@
                                 </div>
                             </div>
                         </article>
-                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
-                                class="fa-solid fa-x"></i></button>
+                        <button class="button-modal" onclick="document.getElementById('2demoDialog').close()" type="reset"> <i
+                                class="fa-solid fa-x" ></i></button>
                     </dialog>
                 </div>
                 <div class="planet">
@@ -141,14 +146,15 @@
                             Она имеет самый длинный период вращения вокруг своей оси среди всех планет Солнечной системы
                             и вращается
                             противоположном направлении.</p>
-                        <button>Купить</button>
+                        <button onclick="document.getElementById('3demoDialog').showModal()" class="button_video"
+                            type="reset">Купить</button>
                     </div>
                     <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Full_Venus.png" alt="">
-                    <dialog id="1demoDialog">
+                    <dialog id="3demoDialog">
                         <article class="prodav">
                             <div class="card">
-                                <h1>Солнце</h1>
-                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <h1>Венера</h1>
+                                <div><img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Full_Venus.png" alt=""></div>
                                 <div class="glowing-text">2025</div>
                             </div>
                             <div class="card">
@@ -185,7 +191,7 @@
                                 </div>
                             </div>
                         </article>
-                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                        <button class="button-modal" type="reset" onclick="document.getElementById('3demoDialog').close()"> <i
                                 class="fa-solid fa-x"></i></button>
                     </dialog>
                 </div>
@@ -197,14 +203,15 @@
                             среди планет земной группы, в которую входят также Меркурий, Венера и Марс.
                             Единственное известное человеку в настоящее время тело во Вселенной, населённое живыми
                             организмами.</p>
-                        <button>Купить</button>
+                        <button onclick="document.getElementById('4demoDialog').showModal()" class="button_video"
+                            type="reset">Купить</button>
                     </div>
                     <img class="earth" src="earth.png" alt="">
-                    <dialog id="1demoDialog">
+                    <dialog id="4demoDialog">
                         <article class="prodav">
                             <div class="card">
-                                <h1>Солнце</h1>
-                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <h1>Земля</h1>
+                                <div><img class="earth" src="earth.png" alt=""></div>
                                 <div class="glowing-text">2025</div>
                             </div>
                             <div class="card">
@@ -241,7 +248,7 @@
                                 </div>
                             </div>
                         </article>
-                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                        <button class="button-modal" onclick="document.getElementById('4demoDialog').close()" type="reset"> <i
                                 class="fa-solid fa-x"></i></button>
                     </dialog>
                 </div>
@@ -252,16 +259,19 @@
                             Названа в честь Марса — древнеримского бога войны, соответствующего древнегреческому Аресу.
                             Из-за красноватого оттенка поверхности, придаваемого ей минералом маггемитом Марс называют
                             Красной планетой.</p>
-                        <button>Купить</button>
+                        <button onclick="document.getElementById('5demoDialog').showModal()" class="button_video"
+                            type="reset">Купить</button>
                     </div>
                     <img class="earth"
                         src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVwyF9xE9COWb6CVIjit7c2A2h5F8NN-ZPsnrd-UhijRSZFmHN94Puo1GDelSMl5NQJ8WEwrPmIWSPq-LVflcPSffmTponUNIswaxHw929Phexnsihyou87HRO2urAnPwcjYUxJDs4fPzw/s640/mars_planet_PNG26.png"
                         alt="">
-                    <dialog id="1demoDialog">
+                    <dialog id="5demoDialog">
                         <article class="prodav">
                             <div class="card">
-                                <h1>Солнце</h1>
-                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <h1>Марс</h1>
+                                <div><img class="earth"
+                        src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVwyF9xE9COWb6CVIjit7c2A2h5F8NN-ZPsnrd-UhijRSZFmHN94Puo1GDelSMl5NQJ8WEwrPmIWSPq-LVflcPSffmTponUNIswaxHw929Phexnsihyou87HRO2urAnPwcjYUxJDs4fPzw/s640/mars_planet_PNG26.png"
+                        alt=""></div>
                                 <div class="glowing-text">2025</div>
                             </div>
                             <div class="card">
@@ -298,7 +308,7 @@
                                 </div>
                             </div>
                         </article>
-                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                        <button class="button-modal" onclick="document.getElementById('5demoDialog').close()" type="reset"> <i
                                 class="fa-solid fa-x"></i></button>
                     </dialog>
                 </div>
@@ -310,14 +320,15 @@
                             Ряд атмосферных явлений на Юпитере — штормы, молнии, полярные сияния, — имеют масштабы, на
                             порядки превосходящие земные.
                         </p>
-                        <button>Купить</button>
+                        <button onclick="document.getElementById('6demoDialog').showModal()" class="button_video"
+                            type="reset">Купить</button>
                     </div>
                     <img class="earth" src="upiter2.png" alt="">
-                    <dialog id="1demoDialog">
+                    <dialog id="6demoDialog">
                         <article class="prodav">
                             <div class="card">
-                                <h1>Солнце</h1>
-                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <h1>Юпитер</h1>
+                                <div><img class="earth" src="upiter2.png" alt=""></div>
                                 <div class="glowing-text">2025</div>
                             </div>
                             <div class="card">
@@ -354,7 +365,7 @@
                                 </div>
                             </div>
                         </article>
-                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                        <button class="button-modal" onclick="document.getElementById('6demoDialog').close()" type="reset"> <i
                                 class="fa-solid fa-x"></i></button>
                     </dialog>
                 </div>
@@ -366,27 +377,15 @@
                             земледелия.
                             В основном Сатурн состоит из водорода, с примесями гелия и следами воды, метана, аммиака и
                             тяжёлых элементов.</p>
-                        <button>Купить</button>
+                        <button onclick="document.getElementById('7demoDialog').showModal()" class="button_video"
+                            type="reset">Купить</button>
                     </div>
                     <img class="saturn" src="saturn.png" alt="">
-                </div>
-                <div class="planet">
-                    <div class="planet-inf-alter">
-                        <h1>Уран</h1>
-                        <p>Седьмая по удалённости от Солнца, третья по диаметру и четвёртая по массе.
-                            В отличие от газовых гигантов — Сатурна и Юпитера, в недрах Урана и схожего с ним Нептуна
-                            отсутствует металлический водород, но зато много льда в его высокотемпературных
-                            модификациях.
-                        </p>
-                        <button>Купить</button>
-                    </div>
-                    <img class="saturn" src="https://upload.wikimedia.org/wikipedia/commons/3/34/Transparent_Uranus.png"
-                        alt="">
-                    <dialog id="1demoDialog">
+                    <dialog id="7demoDialog">
                         <article class="prodav">
                             <div class="card">
-                                <h1>Солнце</h1>
-                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <h1>Сатурн</h1>
+                                <div><img class="saturn" src="saturn.png" alt=""></div>
                                 <div class="glowing-text">2025</div>
                             </div>
                             <div class="card">
@@ -423,7 +422,66 @@
                                 </div>
                             </div>
                         </article>
-                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                        <button class="button-modal" type="reset" onclick="document.getElementById('7demoDialog').close()" type="reset"> <i
+                                class="fa-solid fa-x"></i></button>
+                    </dialog>
+                </div>
+                <div class="planet">
+                    <div class="planet-inf-alter">
+                        <h1>Уран</h1>
+                        <p>Седьмая по удалённости от Солнца, третья по диаметру и четвёртая по массе.
+                            В отличие от газовых гигантов — Сатурна и Юпитера, в недрах Урана и схожего с ним Нептуна
+                            отсутствует металлический водород, но зато много льда в его высокотемпературных
+                            модификациях.
+                        </p>
+                        <button onclick="document.getElementById('8demoDialog').showModal()" class="button_video"
+                            type="reset">Купить</button>
+                    </div>
+                    <img class="saturn" src="https://upload.wikimedia.org/wikipedia/commons/3/34/Transparent_Uranus.png"
+                        alt="">
+                    <dialog id="8demoDialog">
+                        <article class="prodav">
+                            <div class="card">
+                                <h1>Уран</h1>
+                                <div><img class="saturn" src="https://upload.wikimedia.org/wikipedia/commons/3/34/Transparent_Uranus.png"
+                        alt=""></div>
+                                <div class="glowing-text">2025</div>
+                            </div>
+                            <div class="card">
+                                <div class="checkbox-group">
+
+                                    <form class="form-example">
+                                        <div class="form-group">
+                                            <label for="name">Имя:
+                                            </label>
+                                            <input type="text" id="name" placeholder="Введите ваше имя">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Email:
+                                            </label>
+                                            <input type="email" id="email" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Адрес:
+                                            </label>
+                                            <input type="text" id="adres" placeholder="Введите ваш email">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="message">Сообщение для доставки:
+                                            </label>
+                                            <textarea id="message" rows="4"
+                                                placeholder="Введите ваше сообщение"></textarea>
+                                        </div>
+
+                                        <div>
+                                            <div class="form-group">
+                                                <button type="submit" class="btn btn-primary">Оплатить</button>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+                        </article>
+                        <button class="button-modal" onclick="document.getElementById('8demoDialog').close()" type="reset"> <i
                                 class="fa-solid fa-x"></i></button>
                     </dialog>
                 </div>
@@ -435,15 +493,17 @@
                             системы, а по экваториальному диаметру Нептун занимает четвёртое место, превосходя Землю в
                             3,9 раза.
                             Планета названа в честь Нептуна — римского бога морей.</p>
-                        <button>Купить</button>
+                        <button onclick="document.getElementById('9demoDialog').showModal()" class="button_video"
+                            type="reset">Купить</button>
                     </div>
                     <img class="saturn"
                         src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Transparent_Neptune.png" alt="">
-                    <dialog id="1demoDialog">
+                    <dialog id="9demoDialog">
                         <article class="prodav">
                             <div class="card">
-                                <h1>Солнце</h1>
-                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <h1>Нептун</h1>
+                                <div><img
+                        src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Transparent_Neptune.png" alt=""></div>
                                 <div class="glowing-text">2025</div>
                             </div>
                             <div class="card">
@@ -480,7 +540,7 @@
                                 </div>
                             </div>
                         </article>
-                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                        <button class="button-modal" onclick="document.getElementById('9demoDialog').close()" type="reset"> <i
                                 class="fa-solid fa-x"></i></button>
                     </dialog>
                 </div>
@@ -491,16 +551,19 @@
                             по массе небесное тело, обращающееся вокруг Солнца — после восьми планет и Эриды.
                             Первоначально Плутон считали девятой классической планетой, но с 2006 года он считается
                             карликовой планетой и крупнейшим объектом пояса Койпера.</p>
-                        <button>Купить</button>
+                        <button onclick="document.getElementById('10demoDialog').showModal()" class="button_video"
+                            type="reset">Купить</button>
                     </div>
                     <img class="saturn"
                         src="https://static.vecteezy.com/system/resources/previews/045/979/649/non_2x/transparent-pluto-globe-on-white-background-free-png.png"
                         alt="">
-                    <dialog id="1demoDialog">
+                    <dialog id="10demoDialog">
                         <article class="prodav">
                             <div class="card">
-                                <h1>Солнце</h1>
-                                <div><img class="sun" src="sun2.png" alt=""></div>
+                                <h1>Плутон</h1>
+                                <div><img
+                        src="https://static.vecteezy.com/system/resources/previews/045/979/649/non_2x/transparent-pluto-globe-on-white-background-free-png.png"
+                        alt=""></div>
                                 <div class="glowing-text">2025</div>
                             </div>
                             <div class="card">
@@ -537,13 +600,14 @@
                                 </div>
                             </div>
                         </article>
-                        <button class="button-modal" onclick="document.getElementById('1demoDialog').close()"> <i
+                        <button class="button-modal" onclick="document.getElementById('10demoDialog').close()" type="reset"> <i
                                 class="fa-solid fa-x"></i></button>
                     </dialog>
                 </div>
             </section>
         </section>
     </main>
+    
 
 </body>
 <script>

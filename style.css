@@ -1,3 +1,4 @@
+
 body {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serifs;
     line-height: 2rem;
@@ -6,13 +7,20 @@ body {
     background-image: radial-gradient(circle at 25% top,
             rgba(54, 21, 107, 0.37),
             rgba(50, 3, 59, 0.589)), url(i.jpg);
+    overflow: hidden;
+    width: 100%;
+  height: 100%;
 }
 
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 100px;
 }
+.prodav img{
+    max-width: 60%;
+    max-height: 60%;
 
+}
 .planet-group {
     position: absolute;
     margin-top: 2.5rem;
@@ -367,6 +375,15 @@ text-shadow:
 0 0 5px rgb(177, 35, 243),
 0 0 10px rgb(177, 35, 243),
 0 0 15px rgb(177, 35, 243);
+animation: neon-1 .1s ease-in-out infinite alternate;
+}
+@keyframes neon-1 {
+    from {
+        text-shadow: 0 0 6px rgba(145, 72, 214, 0.92), 0 0 30px rgba(187, 121, 248, 0.479), 0 0 12px rgba(201, 143, 255, 0.52), 0 0 21px rgba(200, 144, 252, 0.92), 0 0 34px rgba(229, 191, 255, 0.78), 0 0 54px rgba(198, 161, 247, 0.92);
+    }
+    to {
+        text-shadow: 0 0 6px rgba(177, 137, 201, 0.98), 0 0 30px rgba(141, 85, 204, 0.534), 0 0 12px rgba(221, 191, 255, 0.58), 0 0 22px rgba(237, 191, 255, 0.84), 0 0 38px rgba(226, 191, 255, 0.88), 0 0 60px #590094;
+    }
 }
 input[type="checkbox"]:checked::after {
     content: "";
